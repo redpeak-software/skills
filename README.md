@@ -37,14 +37,16 @@ Run Red Peak's deterministic auditors on demand via REST API or as hosted MCP to
 | [Supplier Price List Diff Auditor](https://apify.com/redpeaksoftware/redpeak-supplier-diff) | `$0.15/audit` | Vendor price-sheet diffing to catch silent cost hikes, dropped SKUs, and margin bleed. |
 | [Marketplace Variant Matrix Gap Auditor](https://apify.com/redpeaksoftware/redpeak-variant-gaps) | `$0.10/audit` | Variant matrix QA to flag missing size/color combinations and broken parent-child SKUs. |
 
-## Related Tools & Skills
+## GitHub Marketplace Actions & Paid Offline Tools
 
-- **GitHub Marketplace Action (Live):** [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([`redpeak-software/querytroll-action`](https://github.com/redpeak-software/querytroll-action))
-- **Open-Source GitHub Actions & Benchmarks:** [canarycell-action](https://github.com/redpeak-software/canarycell-action) · [tracekeel-action](https://github.com/redpeak-software/tracekeel-action) · [weightlock-action](https://github.com/redpeak-software/weightlock-action) · [sql-cost-antipatterns](https://github.com/redpeak-software/sql-cost-antipatterns) · [mcp-security-benchmarks](https://github.com/redpeak-software/mcp-security-benchmarks)
-- **Free Zero-Upload Browser Tools:**
-  - [QueryTroll SQL Cost Linter](https://querytroll.com/sql-cost-linter) (Snowflake & BigQuery SQL)
-  - [GroveMargin CSV Bleed Auditor](https://grovemargin.com/csv-bleed-auditor) (Shopify & supplier catalog CSVs)
-  - [Red Peak Software](https://redpeaksoftware.com/)
+- **4 Live Free MIT GitHub Marketplace Actions:**
+  - [QueryTroll SQL Cost Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate) ([source](https://github.com/redpeak-software/querytroll-action)) · [CanaryCell Skill & MCP Security Gate](https://github.com/marketplace/actions/canarycell-skill-mcp-security-gate) ([source](https://github.com/redpeak-software/canarycell-action)) · [TraceKeel Session Gate](https://github.com/marketplace/actions/tracekeel-session-gate) ([source](https://github.com/redpeak-software/tracekeel-action)) · [WeightLock Model Integrity](https://github.com/marketplace/actions/weightlock-model-integrity) ([source](https://github.com/redpeak-software/weightlock-action))
+- **9 Live Paid Offline Tools on itch.io ([`redpeaksoftware.itch.io`](https://redpeaksoftware.itch.io/) — instant download, zero subscriptions):**
+  - [KerbWright Shopify Liquid WCAG 2.1 Fixer (`$39`)](https://redpeaksoftware.itch.io/kerbwright-wcag-fixer) · [Game Asset Pre-Export QA Suite (`$29`, GPL-3.0-or-later)](https://redpeaksoftware.itch.io/game-asset-pre-export-qa-suite) · [CardiGauge Metrics Cardinality Guard (`$29`)](https://redpeaksoftware.itch.io/cardigauge-cardinality-guard) · [Studio Client Handoff Kit 5-Pack (`$29`)](https://redpeaksoftware.itch.io/studio-client-handoff-kit-5pack) · [Collection Catalog Turntable Renderer (`$24`, GPL-3.0-or-later)](https://redpeaksoftware.itch.io/collection-catalog-turntable-renderer) · [BenchSpool Pixel Pipeline 3-Pack (`$19.99`)](https://redpeaksoftware.itch.io/benchspool-pixel-pipeline-3pack) · [Maker Shop Calculator Vault 8-in-1 (`$19`)](https://redpeaksoftware.itch.io/maker-shop-calculator-vault) · [Data QA CLI Toolkit 5-in-1 (`$19`)](https://redpeaksoftware.itch.io/data-qa-cli-toolkit) · [Parametric Workshop Jigs 5-Pack (`$15`)](https://redpeaksoftware.itch.io/parametric-workshop-jigs-5pack)
+- **Open-Source Benchmarks, IDE Extensions & Free Browser Tools:**
+  - Benchmarks (MIT): [sql-cost-antipatterns](https://github.com/redpeak-software/sql-cost-antipatterns) · [mcp-security-benchmarks](https://github.com/redpeak-software/mcp-security-benchmarks)
+  - Open VSX: [QueryTroll SQL Cost Linter](https://open-vsx.org/extension/redpeak-software/querytroll-sql-cost-linter) · [CanaryCell MCP Security Linter](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter)
+  - Browser Tools: [QueryTroll SQL Cost Linter](https://querytroll.com/sql-cost-linter) · [GroveMargin CSV Bleed Auditor](https://grovemargin.com/csv-bleed-auditor) · [Red Peak Software](https://redpeaksoftware.com/)
 
 ## Links
 
